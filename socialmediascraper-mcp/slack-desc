@@ -1,0 +1,13 @@
+# Exactly11 lines; ruler starts at the colon.
+                      |-----handy-ruler------------------------------------------------------|
+socialmediascraper-mcp: socialmediascraper-mcp (Node stdio request planner)
+socialmediascraper-mcp:
+socialmediascraper-mcp: Local discovery, inspection and preview of social-data API requests.
+socialmediascraper-mcp: Dated197-operation catalog; original4 MCP tools over stdin/stdout.
+socialmediascraper-mcp: Free MIT client; separately paid data execution is default-off.
+socialmediascraper-mcp: Requires Node; no API key is required for local planning.
+socialmediascraper-mcp: Integrity-locked production dependencies; no lifecycle scripts.
+socialmediascraper-mcp: No provider/model/paid calls in the supplied synthetic tests.
+socialmediascraper-mcp: https://socialmediascraper.org/
+socialmediascraper-mcp:
+socialmediascraper-mcp:

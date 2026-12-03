@@ -1,0 +1,7 @@
+{
+  "sboToolsURL": "https://slackware.uk/~urchlay/repos/sbo-maintainer-tools/snapshot/sbo-maintainer-tools-0.9.10.tar.gz",
+  "sboToolsSHA256": "2202e418f80e7507e523f9ebf3ec24b6aba5a1a19341903d2159ad436991bf05",
+  "nodeURL": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.xz",
+  "nodeSHA256": "6c172a9ab6718f7b801fb5a7bd486af2ee5e32758086a04b84fcce2aa77095e6",
+  "image": "vbatts/slackware@sha256:93515a709cf6f12ca093f728b3716afad40b9ed92198feb439e939e6859e0df7"
+}

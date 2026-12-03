@@ -1,0 +1,21 @@
+name: Actual patched Slackware15 userspace package verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  slackware-native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Fetch pinned sources and current official native patch packages
+        run: python3 cloud/prepare.py
+      - name: Real offline Slackware15 userspace build install stdio uninstall
+        run: |
+          set -euo pipefail
+          image=$(python3 -c 'import json;print(json.load(open("cloud-tools.json"))["image"])')
+          docker run --rm --network none -v "$PWD:/work" -w /work "$image" bash /work/cloud/native.sh
+          echo SLACKWARE_OFFLINE_CONTAINER_VERIFICATION_OK
